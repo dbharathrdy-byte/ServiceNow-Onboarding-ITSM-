@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="catalog_script_client">
+    <catalog_script_client action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <applies_catalog>true</applies_catalog>
+        <applies_extended>false</applies_extended>
+        <applies_req_item>false</applies_req_item>
+        <applies_sc_task>false</applies_sc_task>
+        <applies_target_record>false</applies_target_record>
+        <applies_to>item</applies_to>
+        <cat_item display_value="New Employee Onboarding">fe7cdaae8376f61011ed7296feaad320</cat_item>
+        <cat_variable>IO:03ecdaee8376f61011ed7296feaad367</cat_variable>
+        <condition/>
+        <description/>
+        <field/>
+        <global>true</global>
+        <isolate_script>true</isolate_script>
+        <messages/>
+        <name>Filter Laptop Options by Dept</name>
+        <order/>
+        <published_ref/>
+        <script><![CDATA[(function onChange(control, oldValue, newValue, isLoading) {
+    if (isLoading || newValue === '') {
+        return;
+    }
+
+    // Get the visible name of the selected department
+    var departmentName = g_form.getDisplayValue('department'); 
+
+    // --- MUST MATCH YOUR VARIABLE NAMES & CHOICE VALUES EXACTLY ---
+    var laptopVar = 'laptop_type'; // Variable Name
+    var winVal = 'windows';        // Windows Choice Value
+    var macVal = 'mac';            // Mac Choice Value
+    var linuxVal = 'linux';        // Linux Choice Value
+
+    // List of department NAMES that should only see Windows
+    // Use the exact Labels you see on the form (e.g., 'Sales', 'Finance', 'HR')
+    var restrictedDeptNames = ['Sales', 'Finance', 'HR']; 
+
+    if (restrictedDeptNames.indexOf(departmentName) > -1) {
+        // Condition met: Filter options
+        g_form.clearOptions(laptopVar);
+        g_form.addOption(laptopVar, winVal, 'Windows', 200);
+        g_form.setValue(laptopVar, winVal);
+    } else {
+        // Condition NOT met: Re-add all options for other departments
+        g_form.clearOptions(laptopVar);
+        g_form.addOption(laptopVar, winVal, 'Windows', 200);
+        g_form.addOption(laptopVar, macVal, 'Mac', 100);
+        g_form.addOption(laptopVar, linuxVal, 'Linux', 300);
+    }
+}
+)]]></script>
+        <sys_class_name>catalog_script_client</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-06 19:15:36</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>a320ad9f8376321011ed7296feaad361</sys_id>
+        <sys_mod_count>14</sys_mod_count>
+        <sys_name>Filter Laptop Options by Dept</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="TechCorp Onboarding" source="x_1547318_techco_0">1111d22a8336f61011ed7296feaad333</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="TechCorp Onboarding">1111d22a8336f61011ed7296feaad333</sys_scope>
+        <sys_update_name>catalog_script_client_a320ad9f8376321011ed7296feaad361</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-07 16:14:34</sys_updated_on>
+        <table/>
+        <type>onChange</type>
+        <ui_type>10</ui_type>
+        <va_supported>true</va_supported>
+        <variable_set/>
+        <view/>
+    </catalog_script_client>
+</record_update>

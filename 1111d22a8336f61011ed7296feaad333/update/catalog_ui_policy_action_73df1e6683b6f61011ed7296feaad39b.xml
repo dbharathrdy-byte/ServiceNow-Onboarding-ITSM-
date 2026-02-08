@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="catalog_ui_policy_action">
+    <catalog_ui_policy_action action="INSERT_OR_UPDATE">
+        <catalog_item display_value="New Employee Onboarding">fe7cdaae8376f61011ed7296feaad320</catalog_item>
+        <catalog_variable>IO:885f9a2683b6f61011ed7296feaad310</catalog_variable>
+        <cleared>false</cleared>
+        <disabled>ignore</disabled>
+        <field/>
+        <field_message/>
+        <field_message_type>none</field_message_type>
+        <mandatory>true</mandatory>
+        <order>100</order>
+        <sys_class_name>catalog_ui_policy_action</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-04 15:57:20</sys_created_on>
+        <sys_id>73df1e6683b6f61011ed7296feaad39b</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>employee_address</sys_name>
+        <sys_package display_value="TechCorp Onboarding" source="x_1547318_techco_0">1111d22a8336f61011ed7296feaad333</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="TechCorp Onboarding">1111d22a8336f61011ed7296feaad333</sys_scope>
+        <sys_update_name>catalog_ui_policy_action_73df1e6683b6f61011ed7296feaad39b</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-06 16:07:31</sys_updated_on>
+        <table/>
+        <ui_policy display_value="If The employee checked &quot;yes&quot; in the remote employee then the shipping address should be visible">138f926683b6f61011ed7296feaad360</ui_policy>
+        <value/>
+        <value_action>ignore</value_action>
+        <variable>employee_address</variable>
+        <variable_set/>
+        <visible>true</visible>
+    </catalog_ui_policy_action>
+    <sys_translated_text action="delete_multiple" query="documentkey=73df1e6683b6f61011ed7296feaad39b"/>
+</record_update>

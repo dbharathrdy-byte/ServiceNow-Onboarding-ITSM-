@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="catalog_ui_policy_action">
+    <catalog_ui_policy_action action="DELETE">
+        <catalog_item display_value="New Employee Onboarding">fe7cdaae8376f61011ed7296feaad320</catalog_item>
+        <catalog_variable>IO:f74d1a2283b6f61011ed7296feaad3f9</catalog_variable>
+        <cleared>false</cleared>
+        <disabled>true</disabled>
+        <field/>
+        <field_message/>
+        <field_message_type>none</field_message_type>
+        <mandatory>true</mandatory>
+        <order>100</order>
+        <sys_class_name>catalog_ui_policy_action</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-06 17:35:00</sys_created_on>
+        <sys_id>b7380d9f83b2321011ed7296feaad307</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_name>laptop_type</sys_name>
+        <sys_package display_value="TechCorp Onboarding" source="x_1547318_techco_0">1111d22a8336f61011ed7296feaad333</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="TechCorp Onboarding">1111d22a8336f61011ed7296feaad333</sys_scope>
+        <sys_update_name>catalog_ui_policy_action_b7380d9f83b2321011ed7296feaad307</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-06 17:50:10</sys_updated_on>
+        <table/>
+        <ui_policy display_value="Restrict Mac for Sales &amp; Finance">0c28c59f83b2321011ed7296feaad3fc</ui_policy>
+        <value>"Windows"</value>
+        <value_action>set_value</value_action>
+        <variable>laptop_type</variable>
+        <variable_set/>
+        <visible>ignore</visible>
+    </catalog_ui_policy_action>
+    <sys_translated_text action="DELETE" query="documentkey=b7380d9f83b2321011ed7296feaad307"/>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="TechCorp Onboarding">1111d22a8336f61011ed7296feaad333</application>
+        <file_path/>
+        <instance_id>ecb82d371bed7910fe1b43f4bd4bcbb3</instance_id>
+        <instance_name>dev181329</instance_name>
+        <name>catalog_ui_policy_action_b7380d9f83b2321011ed7296feaad307</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="catalog_ui_policy_action"><catalog_ui_policy_action action="INSERT_OR_UPDATE"><catalog_item display_value="New Employee Onboarding">fe7cdaae8376f61011ed7296feaad320</catalog_item><catalog_variable>IO:f74d1a2283b6f61011ed7296feaad3f9</catalog_variable><cleared>false</cleared><disabled>true</disabled><field/><field_message/><field_message_type>none</field_message_type><mandatory>true</mandatory><order>100</order><sys_class_name>catalog_ui_policy_action</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-02-06 17:35:00</sys_created_on><sys_id>b7380d9f83b2321011ed7296feaad307</sys_id><sys_mod_count>4</sys_mod_count><sys_name>laptop_type</sys_name><sys_package display_value="TechCorp Onboarding" source="x_1547318_techco_0">1111d22a8336f61011ed7296feaad333</sys_package><sys_policy/><sys_scope display_value="TechCorp Onboarding">1111d22a8336f61011ed7296feaad333</sys_scope><sys_update_name>catalog_ui_policy_action_b7380d9f83b2321011ed7296feaad307</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-02-06 17:50:10</sys_updated_on><table/><ui_policy display_value="Restrict Mac for Sales &amp; Finance">0c28c59f83b2321011ed7296feaad3fc</ui_policy><value>"Windows"</value><value_action>set_value</value_action><variable>laptop_type</variable><variable_set/><visible>ignore</visible></catalog_ui_policy_action><sys_translated_text action="delete_multiple" query="documentkey=b7380d9f83b2321011ed7296feaad307"/></record_update>]]></payload>
+        <payload_hash>403643917</payload_hash>
+        <record_name>laptop_type</record_name>
+        <reverted_from/>
+        <source>b93596ee8336f61011ed7296feaad3e3</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-06 17:50:10</sys_created_on>
+        <sys_id>27ec491b83f2321011ed7296feaad360</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19c34135f660000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-06 17:50:10</sys_updated_on>
+        <type>Catalog UI Policy Action</type>
+        <update_guid>a3ec491badf232101ca81e23b0f3eb5f</update_guid>
+        <update_guid_history>a3ec491badf232101ca81e23b0f3eb5f:403643917,34ac0dd703f23210f360e9e41c6c6a94:-2143435925,b67c45d731f23210f71d29db9562df0b:403643917,ce0a8593e7f232101e2bf634b0e8e9e6:-2143435925,5979415319f232104fe6dc0980b5522c:-1306889173</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="laptop_type">d110e59f8376321011ed7296feaad37d</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-06 19:13:50</sys_created_on>
+        <sys_db_object display_value="" name="catalog_ui_policy_action">catalog_ui_policy_action</sys_db_object>
+        <sys_id>607a85608dbb48e4bbdd30b7f0144110</sys_id>
+        <sys_metadata>b7380d9f83b2321011ed7296feaad307</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>laptop_type</sys_name>
+        <sys_package display_value="TechCorp Onboarding" source="x_1547318_techco_0">1111d22a8336f61011ed7296feaad333</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="TechCorp Onboarding">1111d22a8336f61011ed7296feaad333</sys_scope>
+        <sys_scope_delete display_value="">57599373e56a47aeb6fcb408cae16964</sys_scope_delete>
+        <sys_update_name>catalog_ui_policy_action_b7380d9f83b2321011ed7296feaad307</sys_update_name>
+        <sys_update_version display_value="catalog_ui_policy_action_b7380d9f83b2321011ed7296feaad307">27ec491b83f2321011ed7296feaad360</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-06 19:13:50</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

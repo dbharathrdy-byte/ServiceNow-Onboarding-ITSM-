@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_scope_privilege">
+    <sys_scope_privilege action="DELETE">
+        <operation>execute</operation>
+        <source_scope display_value="TechCorp Onboarding">1111d22a8336f61011ed7296feaad333</source_scope>
+        <status>allowed</status>
+        <sys_class_name>sys_scope_privilege</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-05 21:54:07</sys_created_on>
+        <sys_id>65da7883837aba1011ed7296feaad3b1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>OnboardingUtils</sys_name>
+        <sys_package display_value="TechCorp Onboarding" source="x_1547318_techco_0">1111d22a8336f61011ed7296feaad333</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="TechCorp Onboarding">1111d22a8336f61011ed7296feaad333</sys_scope>
+        <sys_update_name>sys_scope_privilege_65da7883837aba1011ed7296feaad3b1</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-05 21:54:07</sys_updated_on>
+        <target_name>OnboardingUtils</target_name>
+        <target_scope display_value="TechCorp Onboarding">1111d22a8336f61011ed7296feaad333</target_scope>
+        <target_type>sys_script_include</target_type>
+    </sys_scope_privilege>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="TechCorp Onboarding">1111d22a8336f61011ed7296feaad333</application>
+        <file_path/>
+        <instance_id>ecb82d371bed7910fe1b43f4bd4bcbb3</instance_id>
+        <instance_name>dev181329</instance_name>
+        <name>sys_scope_privilege_65da7883837aba1011ed7296feaad3b1</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_scope_privilege"><sys_scope_privilege action="INSERT_OR_UPDATE"><operation>execute</operation><source_scope display_value="TechCorp Onboarding">1111d22a8336f61011ed7296feaad333</source_scope><status>allowed</status><sys_class_name>sys_scope_privilege</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-02-05 21:54:07</sys_created_on><sys_id>65da7883837aba1011ed7296feaad3b1</sys_id><sys_mod_count>0</sys_mod_count><sys_name>OnboardingUtils</sys_name><sys_package display_value="TechCorp Onboarding" source="x_1547318_techco_0">1111d22a8336f61011ed7296feaad333</sys_package><sys_policy/><sys_scope display_value="TechCorp Onboarding">1111d22a8336f61011ed7296feaad333</sys_scope><sys_update_name>sys_scope_privilege_65da7883837aba1011ed7296feaad3b1</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-02-05 21:54:07</sys_updated_on><target_name>OnboardingUtils</target_name><target_scope display_value="TechCorp Onboarding">1111d22a8336f61011ed7296feaad333</target_scope><target_type>sys_script_include</target_type></sys_scope_privilege></record_update>]]></payload>
+        <payload_hash>1201317324</payload_hash>
+        <record_name>OnboardingUtils</record_name>
+        <reverted_from/>
+        <source>b93596ee8336f61011ed7296feaad3e3</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-05 21:54:07</sys_created_on>
+        <sys_id>d32b34c3837aba1011ed7296feaad324</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19c2fcc5bc50000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-05 21:54:07</sys_updated_on>
+        <type>Cross scope privilege</type>
+        <update_guid>932b34c3897aba107400a0e9f5948823</update_guid>
+        <update_guid_history>932b34c3897aba107400a0e9f5948823:1201317324</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-05 22:27:06</sys_created_on>
+        <sys_db_object display_value="" name="sys_scope_privilege">sys_scope_privilege</sys_db_object>
+        <sys_id>89c28bc256a44c569cfb812d6d7482e4</sys_id>
+        <sys_metadata>65da7883837aba1011ed7296feaad3b1</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>OnboardingUtils</sys_name>
+        <sys_package display_value="TechCorp Onboarding" source="x_1547318_techco_0">1111d22a8336f61011ed7296feaad333</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="TechCorp Onboarding">1111d22a8336f61011ed7296feaad333</sys_scope>
+        <sys_scope_delete display_value="">57599373e56a47aeb6fcb408cae16964</sys_scope_delete>
+        <sys_update_name>sys_scope_privilege_65da7883837aba1011ed7296feaad3b1</sys_update_name>
+        <sys_update_version display_value="sys_scope_privilege_65da7883837aba1011ed7296feaad3b1">d32b34c3837aba1011ed7296feaad324</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-05 22:27:06</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="catalog_script_client">
+    <catalog_script_client action="DELETE">
+        <active>true</active>
+        <applies_catalog>true</applies_catalog>
+        <applies_extended>false</applies_extended>
+        <applies_req_item>true</applies_req_item>
+        <applies_sc_task>true</applies_sc_task>
+        <applies_target_record>true</applies_target_record>
+        <applies_to>item</applies_to>
+        <cat_item display_value="New Employee Onboarding">fe7cdaae8376f61011ed7296feaad320</cat_item>
+        <cat_variable>IO:03ecdaee8376f61011ed7296feaad367</cat_variable>
+        <condition/>
+        <description/>
+        <field/>
+        <global>true</global>
+        <isolate_script>true</isolate_script>
+        <messages/>
+        <name>Check Mac Policy</name>
+        <order>100</order>
+        <published_ref/>
+        <script><![CDATA[function onChange(control, oldValue, newValue, isLoading) {
+    if (isLoading || newValue == '') {
+        g_form.setValue('mac_policy_allowed', 'true'); // Reset on empty
+        return;
+    }
+
+    var ga = new GlideAjax('x_1547318_techco_0.OnboardingUtils'); 
+    ga.addParam('sysparm_name', 'checkMacPolicy'); 
+    ga.addParam('sysparm_deptID', newValue); 
+
+    ga.getXMLAnswer(function(answer) {
+        if (answer == 'blocked') {
+            // 1. Lock the hidden variable
+            g_form.setValue('mac_policy_allowed', 'false'); 
+            
+            // 2. Show the visual warning
+            g_form.showFieldMsg('department', 'Policy: Mac is not available for this department.', 'error');
+            
+            // 3. Optional: Clear the laptop selection immediately
+            if(g_form.getValue('laptop_type') == 'mac') {
+                 g_form.clearValue('laptop_type');
+            }
+        } else {
+            // 4. Unlock if they switch back to a valid department
+            g_form.setValue('mac_policy_allowed', 'true');
+            g_form.hideFieldMsg('department');
+        }
+    });
+}]]></script>
+        <sys_class_name>catalog_script_client</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-05 21:10:38</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>64af688383b6ba1011ed7296feaad3b4</sys_id>
+        <sys_mod_count>8</sys_mod_count>
+        <sys_name>Check Mac Policy</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="TechCorp Onboarding" source="x_1547318_techco_0">1111d22a8336f61011ed7296feaad333</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="TechCorp Onboarding">1111d22a8336f61011ed7296feaad333</sys_scope>
+        <sys_update_name>catalog_script_client_64af688383b6ba1011ed7296feaad3b4</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-06 17:08:24</sys_updated_on>
+        <table/>
+        <type>onChange</type>
+        <ui_type>10</ui_type>
+        <va_supported>true</va_supported>
+        <variable_set/>
+        <view/>
+    </catalog_script_client>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="TechCorp Onboarding">1111d22a8336f61011ed7296feaad333</application>
+        <file_path/>
+        <instance_id>ecb82d371bed7910fe1b43f4bd4bcbb3</instance_id>
+        <instance_name>dev181329</instance_name>
+        <name>catalog_script_client_64af688383b6ba1011ed7296feaad3b4</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="catalog_script_client"&gt;&lt;catalog_script_client action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;applies_catalog&gt;true&lt;/applies_catalog&gt;&lt;applies_extended&gt;false&lt;/applies_extended&gt;&lt;applies_req_item&gt;true&lt;/applies_req_item&gt;&lt;applies_sc_task&gt;true&lt;/applies_sc_task&gt;&lt;applies_target_record&gt;true&lt;/applies_target_record&gt;&lt;applies_to&gt;item&lt;/applies_to&gt;&lt;cat_item display_value="New Employee Onboarding"&gt;fe7cdaae8376f61011ed7296feaad320&lt;/cat_item&gt;&lt;cat_variable&gt;IO:03ecdaee8376f61011ed7296feaad367&lt;/cat_variable&gt;&lt;condition/&gt;&lt;description/&gt;&lt;field/&gt;&lt;global&gt;true&lt;/global&gt;&lt;isolate_script&gt;true&lt;/isolate_script&gt;&lt;messages/&gt;&lt;name&gt;Check Mac Policy&lt;/name&gt;&lt;order&gt;100&lt;/order&gt;&lt;published_ref/&gt;&lt;script&gt;&lt;![CDATA[function onChange(control, oldValue, newValue, isLoading) {
+    if (isLoading || newValue == '') {
+        g_form.setValue('mac_policy_allowed', 'true'); // Reset on empty
+        return;
+    }
+
+    var ga = new GlideAjax('x_1547318_techco_0.OnboardingUtils'); 
+    ga.addParam('sysparm_name', 'checkMacPolicy'); 
+    ga.addParam('sysparm_deptID', newValue); 
+
+    ga.getXMLAnswer(function(answer) {
+        if (answer == 'blocked') {
+            // 1. Lock the hidden variable
+            g_form.setValue('mac_policy_allowed', 'false'); 
+            
+            // 2. Show the visual warning
+            g_form.showFieldMsg('department', 'Policy: Mac is not available for this department.', 'error');
+            
+            // 3. Optional: Clear the laptop selection immediately
+            if(g_form.getValue('laptop_type') == 'mac') {
+                 g_form.clearValue('laptop_type');
+            }
+        } else {
+            // 4. Unlock if they switch back to a valid department
+            g_form.setValue('mac_policy_allowed', 'true');
+            g_form.hideFieldMsg('department');
+        }
+    });
+}]]&gt;&lt;/script&gt;&lt;sys_class_name&gt;catalog_script_client&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-02-05 21:10:38&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;64af688383b6ba1011ed7296feaad3b4&lt;/sys_id&gt;&lt;sys_mod_count&gt;8&lt;/sys_mod_count&gt;&lt;sys_name&gt;Check Mac Policy&lt;/sys_name&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="TechCorp Onboarding" source="x_1547318_techco_0"&gt;1111d22a8336f61011ed7296feaad333&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="TechCorp Onboarding"&gt;1111d22a8336f61011ed7296feaad333&lt;/sys_scope&gt;&lt;sys_update_name&gt;catalog_script_client_64af688383b6ba1011ed7296feaad3b4&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-02-06 17:08:24&lt;/sys_updated_on&gt;&lt;table/&gt;&lt;type&gt;onChange&lt;/type&gt;&lt;ui_type&gt;10&lt;/ui_type&gt;&lt;va_supported&gt;true&lt;/va_supported&gt;&lt;variable_set/&gt;&lt;view/&gt;&lt;/catalog_script_client&gt;&lt;/record_update&gt;</payload>
+        <payload_hash>-1634873308</payload_hash>
+        <record_name>Check Mac Policy</record_name>
+        <reverted_from/>
+        <source>b93596ee8336f61011ed7296feaad3e3</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-06 17:08:24</sys_created_on>
+        <sys_id>3f5345d383b2321011ed7296feaad3e3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19c33ed21920000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-06 17:08:24</sys_updated_on>
+        <type>Catalog Client Scripts</type>
+        <update_guid>bb5345d3b0b23210869bcfae7cf620e2</update_guid>
+        <update_guid_history>bb5345d3b0b23210869bcfae7cf620e2:-1634873308,759d3cd770723210a14009c372d16f16:-1619687553,8166b81b39323210a99c3fd6781eff65:-2135788696,1dd8c5cfe9baba107b9e831dd5b1e7f5:-506891570,5037050fbcbaba10bf3fea6cce08451e:-411679529,0cf5c94b3fbaba100b0b7d24b9f5448f:87934922,fc144d476cbaba10441d496efecbf784:-1179450923,0e44b4472e3aba10e468be164f79f77d:-1631889464,7544b447b23aba10eff8f48015d15458:845830825</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="Check Mac Policy">4195c11b83b2321011ed7296feaad32d</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-06 17:18:04</sys_created_on>
+        <sys_db_object display_value="" name="catalog_script_client">catalog_script_client</sys_db_object>
+        <sys_id>0318de82b60a41888800974e3779a724</sys_id>
+        <sys_metadata>64af688383b6ba1011ed7296feaad3b4</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Check Mac Policy</sys_name>
+        <sys_package display_value="TechCorp Onboarding" source="x_1547318_techco_0">1111d22a8336f61011ed7296feaad333</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="TechCorp Onboarding">1111d22a8336f61011ed7296feaad333</sys_scope>
+        <sys_scope_delete display_value="">57599373e56a47aeb6fcb408cae16964</sys_scope_delete>
+        <sys_update_name>catalog_script_client_64af688383b6ba1011ed7296feaad3b4</sys_update_name>
+        <sys_update_version display_value="catalog_script_client_64af688383b6ba1011ed7296feaad3b4">3f5345d383b2321011ed7296feaad3e3</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-06 17:18:04</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
